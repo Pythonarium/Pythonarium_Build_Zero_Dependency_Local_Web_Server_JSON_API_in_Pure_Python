@@ -1,8 +1,8 @@
 # mini_api_server.py — Zero-dependency HTTP server & JSON API
-from http.server import BaseHTTPRequestHandler, HTTPServer
-import json
-from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from http.server import BaseHTTPRequestHandler, HTTPServer  # Built-in HTTP server & request handler
+import json                                                 # Convert Python dicts <-> JSON strings
+from pathlib import Path                                    # Cross-platform file reading/writing
+from urllib.parse import parse_qs, urlparse                 # Split URL paths & query parameters
 
 # --- Config & in-memory seed data ---
 HOST = "127.0.0.1"
